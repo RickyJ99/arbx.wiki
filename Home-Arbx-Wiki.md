@@ -4,7 +4,8 @@
 **arbx** extracts, aligns, and analyses arbitrage time series between
   Polymarket prediction markets and derivatives (options, futures).             
   This wiki covers architecture, every module, data pipelines, and how to
-  extend the library.                                                           
+  extend the library.          
+                                                 
  ---                                                                           
                                                                                 
   ## Table of Contents                                          
